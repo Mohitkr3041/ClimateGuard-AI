@@ -1,0 +1,8 @@
+langchain==0.1.16
+langchain-community==0.0.33
+langchain-ibm==0.1.4
+chromadb==0.4.24
+sentence-transformers==2.7.0
+gradio>=4.44.1
+python-dotenv==1.0.1
+pypdf==4.2.0

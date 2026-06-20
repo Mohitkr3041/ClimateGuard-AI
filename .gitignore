@@ -1,0 +1,11 @@
+venv/
+.env
+vector_db/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.vscode/
+
+*.log
